@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://v53l6e1hxfev"]
+
+[ext_resource type="Script" uid="uid://dqyoguo516d0t" path="res://Skrypty/baloon.gd" id="1_85o3b"]
+[ext_resource type="Material" uid="uid://ca0lqfvifwbfa" path="res://Assety/MaterialBaloon.tres" id="2_vpisu"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_ooilb"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ooilb"]
+
+[node name="Baloon" type="Area3D"]
+script = ExtResource("1_85o3b")
+
+[node name="MeshKuli" type="MeshInstance3D" parent="."]
+material_override = ExtResource("2_vpisu")
+mesh = SubResource("SphereMesh_ooilb")
+
+[node name="ColiderKuli" type="CollisionShape3D" parent="."]
+shape = SubResource("SphereShape3D_ooilb")
+
+[connection signal="input_event" from="." to="." method="_on_input_event"]
