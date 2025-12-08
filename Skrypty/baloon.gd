@@ -1,13 +1,8 @@
 extends Area3D
 
-
-@export var punkty: int=1
-@export var przysrot_balona: float=0.2
-@export var max_klikow: int=3
-
-
-
-
+@export var punkty : int = 1
+@export var przysrot_balona : float = 0.2
+@export var max_klikow : int = 3
 
 func _on_input_event(camera: Node, event: InputEvent,
 event_position: Vector3, normal: Vector3, shape_idx: int) -> void:

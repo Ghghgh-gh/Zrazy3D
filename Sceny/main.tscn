@@ -7,9 +7,9 @@
 
 [node name="Main" type="Node3D" node_paths=PackedStringArray("tablica_wynikow")]
 script = ExtResource("1_a1hcm")
-tablica_wynikow = NodePath("Text")
+tablica_wynikow = NodePath("Scoreboard")
 
-[node name="Slonce" type="DirectionalLight3D" parent="."]
+[node name="Sun" type="DirectionalLight3D" parent="."]
 transform = Transform3D(-0.04103847, 0.37263918, -0.9270685, 0, 0.92785007, 0.3729534, 0.9991576, 0.015305434, -0.03807755, -4.068487, 2.062642, -0.29932344)
 
 [node name="KameraGlowna" type="Camera3D" parent="."]
@@ -46,7 +46,7 @@ punkty = 2
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7964803, 0, 1.2858424)
 max_klikow = 2
 
-[node name="Text" type="Label" parent="."]
+[node name="Scoreboard" type="Label" parent="."]
 offset_right = 40.0
 offset_bottom = 23.0
 text = "	WYNIK: 0"
