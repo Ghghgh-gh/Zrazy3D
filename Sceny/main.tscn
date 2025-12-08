@@ -15,34 +15,34 @@ transform = Transform3D(-0.04103847, 0.37263918, -0.9270685, 0, 0.92785007, 0.37
 [node name="KameraGlowna" type="Camera3D" parent="."]
 transform = Transform3D(0.999936, -0.0032224613, 0.010847165, 0, 0.9585936, 0.2847777, -0.011315708, -0.28475946, 0.9585322, 0.027360134, 1.6639225, 4.0075793)
 
-[node name="WszytskieBalony" type="Node" parent="."]
+[node name="KontenerBalonow" type="Node" parent="."]
 
-[node name="Baloon" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 
-[node name="Baloon2" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon2" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.1707659, 0, -0.419909)
 max_klikow = 1
 
-[node name="Baloon3" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon3" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.26231873, 1.1835508, 0.28529215)
 max_klikow = 1
 
-[node name="Baloon4" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon4" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0317566, 0, 0.9800706)
 punkty = 3
 max_klikow = 4
 
-[node name="Baloon5" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon5" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6035244, 1.2411153, -0.35832644)
 
-[node name="Baloon6" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon6" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4054322, 0, 0.58015966)
 
-[node name="Baloon7" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon7" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1631202, 0, -2.2213058)
 punkty = 2
 
-[node name="Baloon8" parent="WszytskieBalony" instance=ExtResource("2_rx770")]
+[node name="Baloon8" parent="KontenerBalonow" instance=ExtResource("2_rx770")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7964803, 0, 1.2858424)
 max_klikow = 2
 
