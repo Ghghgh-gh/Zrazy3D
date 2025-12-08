@@ -20,7 +20,7 @@ func _aktualizacja_wyniku(wartosc_punktowa) -> void:
 	tablica_wynikow.text = str("WYNIK: ", wynik)
 	pop_sound.play()
 	
-	await get_tree().create_timer(1.0).timeout
+	await get_tree().create_timer(0.1).timeout
 	if kontener_balonow.get_child_count() == 0:
 		print("powinienem zresetowac")
 		_respawn_baloons()
