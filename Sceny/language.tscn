@@ -1,0 +1,98 @@
+[gd_scene load_steps=5 format=3 uid="uid://b2lu63lbq6fx1"]
+
+[ext_resource type="Script" uid="uid://do45dgqmgwjxb" path="res://Skrypty/language.gd" id="1_6goht"]
+[ext_resource type="FontFile" uid="uid://bjvk6xrlh6g15" path="res://Assety/Fonts/Super Chiby.ttf" id="2_gwlcu"]
+[ext_resource type="Texture2D" uid="uid://c7an56e63lw53" path="res://Assety/Grafiki/bafc8c01d35d11db52aa54b8e3d65ecd.jpg" id="3_wsbnp"]
+[ext_resource type="Texture2D" uid="uid://dmggetnrvtpw5" path="res://Assety/Grafiki/qHpfQ2C.jpg" id="4_takis"]
+
+[node name="Language" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_6goht")
+
+[node name="Button" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.87500006
+anchor_top = 0.90400004
+anchor_right = 0.87500006
+anchor_bottom = 0.90400004
+offset_left = -124.00006
+offset_top = -47.792053
+offset_right = 124.99994
+offset_bottom = 48.207947
+theme_override_fonts/font = ExtResource("2_gwlcu")
+theme_override_font_sizes/font_size = 67
+text = "POWROT_"
+
+[node name="polski" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.77500004
+anchor_top = 0.284
+anchor_right = 0.77500004
+anchor_bottom = 0.284
+offset_left = -555.80005
+offset_top = -1.0320129
+offset_right = -274.80005
+offset_bottom = 94.96799
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_gwlcu")
+theme_override_font_sizes/font_size = 67
+text = "PL_"
+
+[node name="ang" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.77500004
+anchor_top = 0.45400003
+anchor_right = 0.77500004
+anchor_bottom = 0.45400003
+offset_left = -555.80005
+offset_top = 0.8079834
+offset_right = -274.80005
+offset_bottom = 96.80798
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_gwlcu")
+theme_override_font_sizes/font_size = 67
+text = "ENG_"
+
+[node name="filippino" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.77500004
+anchor_top = 0.63000005
+anchor_right = 0.77500004
+anchor_bottom = 0.63000005
+offset_left = -555.80005
+offset_top = -1.2400208
+offset_right = -274.80005
+offset_bottom = 94.75998
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_gwlcu")
+theme_override_font_sizes/font_size = 67
+text = "FIL_"
+
+[node name="Bafc8c01d35d11Db52Aa54b8e3d65Ecd" type="Sprite2D" parent="."]
+position = Vector2(49.000004, 59.999996)
+scale = Vector2(0.7785325, 0.9205426)
+texture = ExtResource("3_wsbnp")
+centered = false
+
+[node name="QHpfQ2c" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(1095.75, 477.5)
+scale = Vector2(1.1503422, 1.1189139)
+texture = ExtResource("4_takis")
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="polski" to="." method="_on_polski_button_down"]
+[connection signal="button_down" from="ang" to="." method="_on_ang_button_down"]
+[connection signal="button_down" from="filippino" to="." method="_on_filippino_button_down"]

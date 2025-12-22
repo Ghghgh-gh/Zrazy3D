@@ -31,3 +31,11 @@ func _respawn_baloons():
 		var baloon = baloon_scene.instantiate()
 		baloon.transform = data.transform
 		kontener_balonow.add_child(baloon)
+		
+
+
+
+
+
+func _on_button_button_down() -> void:
+	get_tree().change_scene_to_file("res://Sceny/menu.tscn")

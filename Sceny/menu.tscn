@@ -1,0 +1,75 @@
+[gd_scene load_steps=4 format=3 uid="uid://cxsk6copo44pf"]
+
+[ext_resource type="Script" uid="uid://bhh2y2yjjsvo1" path="res://Skrypty/menu.gd" id="1_r5ymi"]
+[ext_resource type="FontFile" uid="uid://bjvk6xrlh6g15" path="res://Assety/Fonts/Super Chiby.ttf" id="2_107fy"]
+[ext_resource type="Texture2D" uid="uid://6nim5717tkkv" path="res://Assety/Grafiki/libertx-acosta-captura-de-pantalla-80.jpg" id="3_6uwjq"]
+
+[node name="Menu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r5ymi")
+
+[node name="Start" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.632
+anchor_top = 0.321
+anchor_right = 0.632
+anchor_bottom = 0.321
+offset_left = -328.06403
+offset_top = -72.00801
+offset_right = -72.064026
+offset_bottom = 23.99199
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_107fy")
+theme_override_font_sizes/font_size = 67
+text = "START"
+
+[node name="wyjscie" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.632
+anchor_top = 0.74100006
+anchor_right = 0.632
+anchor_bottom = 0.74100006
+offset_left = -328.06403
+offset_top = -72.16803
+offset_right = -72.064026
+offset_bottom = 23.83197
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_107fy")
+theme_override_font_sizes/font_size = 67
+text = "WYJSCIE_"
+
+[node name="jezyk" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.632
+anchor_top = 0.531
+anchor_right = 0.632
+anchor_bottom = 0.531
+offset_left = -328.06403
+offset_top = -72.08801
+offset_right = -72.064026
+offset_bottom = 23.911987
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_107fy")
+theme_override_font_sizes/font_size = 67
+text = "LANGUAGE_"
+
+[node name="LibertxAcostaCapturaDePantalla80" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(905.75, 600.99994)
+scale = Vector2(1.1514102, 1.274468)
+texture = ExtResource("3_6uwjq")
+
+[connection signal="pressed" from="Start" to="." method="_on_button_pressed"]
+[connection signal="button_down" from="wyjscie" to="." method="_on_wyjscie_button_down"]
+[connection signal="button_down" from="jezyk" to="." method="_on_ustawienia_button_down"]

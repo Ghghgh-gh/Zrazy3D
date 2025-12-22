@@ -10,11 +10,30 @@ config_version=5
 
 [application]
 
-config/name="BloonsMonkeyTowerDefense3000Zrazy"
-run/main_scene="uid://y06awc71k28d"
+config/name="MałpyBroniąceWieżyPrzedBalonami3000Zrazy"
+config/name_localized={
+"en": "BloonsMonkeyTowerDefense3000Zrazy",
+"fil": "UnggoynaNagtatanggolsaToreLabansamgaLobo3000mgaTarantado"
+}
+run/main_scene="uid://cxsk6copo44pf"
 config/features=PackedStringArray("4.5", "Forward Plus")
-config/icon="res://icon.svg"
+boot_splash/bg_color=Color(0.49927288, 0.68153465, 0.8952312, 1)
+boot_splash/image="uid://sl64c1fqoxl4"
+config/icon="uid://cmqtjl30vexcq"
+
+[display]
+
+window/size/mode=3
+mouse_cursor/custom_image="uid://b8x0ptl6p2l4v"
 
 [dotnet]
 
 project/assembly_name="BloonsMonkeyTowerDefense3000Zrazy"
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://Locations/Translation.en.translation", "res://Locations/Translation.fil.translation", "res://Locations/Translation.pl.translation")
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
